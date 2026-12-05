@@ -97,14 +97,6 @@ Seat state is tracked in a 2D array, and booked seats update the pricing and the
   <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,html,css,java,git,github,vscode,postman&perline=12" alt="Skills" />
 </p>
 
-## 🐍 Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amandeep0008/Amandeep0008/output/github-snake-dark.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Amandeep0008/Amandeep0008/output/github-snake.svg" />
-  </picture>
-</p>
 
 ## 📫 Contact
 
