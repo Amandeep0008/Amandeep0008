@@ -10,8 +10,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amandeep-singh-17304b320)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amandeepsingh48525@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=Amandeep0008&label=Profile+views&color=0f766e&style=flat" alt="Profile views" />
-
 </div>
 
 ## 👋 About me
@@ -22,39 +20,81 @@ B.Tech IT graduate (2026) from Kolkata, India. I build full-stack web apps with 
 - 📚 Learning: data structures and algorithms, backend fundamentals
 - 📍 Open to jobs in any city in India
 
+---
+
 ## 🚀 Projects
 
-### [ChatOrbit](https://github.com/Amandeep0008/chatorbit) · [Live demo](https://orbit-chat-project.vercel.app/)
-A real-time chat app with chat groups, live typing indicators, an online users list and saved message history.
-`React` `Node.js` `Express` `MongoDB` `Socket.io` `JWT`
+### 💬 ChatOrbit: real-time chat app
+[**Live demo**](https://orbit-chat-project.vercel.app/) · [**Source code**](https://github.com/Amandeep0008/chatorbit)
 
-### [Job Application Tracker](https://github.com/Amandeep0008/job-application-tracker) · [Live demo](https://job-application-tracker-frontend-uu66.onrender.com/)
-A full-stack MERN app to track job applications across six stages, with JWT authentication, an MVC-structured REST API and a MongoDB aggregation pipeline for a stats dashboard.
-`React` `Node.js` `Express` `MongoDB` `JWT`
+![ChatOrbit chat screen](https://raw.githubusercontent.com/Amandeep0008/chatorbit/main/docs/screenshots/chat.png)
 
-### [CineBook](https://github.com/Amandeep0008/cinebook-booking-engine) · [Live demo](https://cinebook-booking-engine.vercel.app/)
-A movie ticket booking app with a seat map, tiered pricing, a validated checkout flow and localStorage persistence.
-`HTML` `CSS` `JavaScript`
+A chat app where users sign up, join chat groups and talk live. Messages are saved, so the history is still there when you come back.
+
+**Features**
+- Register and log in with JWT authentication, with passwords hashed using bcrypt
+- Three chat groups (General, JavaScript, Random), each with its own separate conversation
+- Messages delivered instantly to everyone in the group using WebSockets (Socket.io)
+- The last 50 saved messages load when you join a group
+- Live online users list and an animated "typing" indicator
+- Responsive layout with avatars, message grouping and timestamps
+
+**How it works**
+The React app logs in through the REST API and receives a token. It then opens a Socket.io connection and sends the token in the handshake, and the server checks it before allowing the connection. Joining a group puts the user in a Socket.io room. Each message is saved in MongoDB and then broadcast to that room.
+
+**Tech:** `React` `Vite` `Node.js` `Express` `Socket.io` `MongoDB` `Mongoose` `JWT` `bcrypt`
+**Deployed on:** Vercel (frontend) and Render (backend)
+
+**What I learned:** how WebSockets differ from REST, how to keep conversations separate with rooms, how to protect a socket connection with JWT, and how to debug a production-only bug where file names are case-sensitive on Linux but not on Windows.
+
+---
+
+### 📋 Job Application Tracker: full-stack MERN app
+[**Live demo**](https://job-application-tracker-frontend-uu66.onrender.com/) · [**Source code**](https://github.com/Amandeep0008/job-application-tracker)
+
+A tracker to keep all job applications in one place and see how the search is going.
+
+**Features**
+- Add, edit and delete job applications
+- Six pipeline stages (Wishlist, Applied, Assessment, Interviewing, Offered, Rejected) changed from a dropdown, with colored status badges
+- A stats dashboard showing the number of applications in each stage
+- Register and log in, with each user seeing only their own data
+
+**How it works**
+The Express API follows an MVC structure (routes, controllers and Mongoose models) with schema validation. Authentication uses JWT with bcrypt hashing, and a protect middleware guards every private route. The stats dashboard is powered by a MongoDB aggregation pipeline (`$match`, `$group`) that runs per user. The React frontend talks to the API through an Axios service layer.
+
+**Tech:** `React` `Vite` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `bcrypt` `Axios`
+**Deployed on:** Render, with environment-based configuration
+
+**What I learned:** structuring a backend in layers, securing routes with middleware, and using aggregation to compute data in the database instead of in the browser.
+
+---
+
+### 🎬 CineBook: movie ticket booking app
+[**Live demo**](https://cinebook-booking-engine.vercel.app/) · [**Source code**](https://github.com/Amandeep0008/cinebook-booking-engine)
+
+A booking app where users browse movies, pick seats and check out.
+
+**Features**
+- Interactive seat map with premium, standard and economy tiers and dynamic pricing
+- Simulated checkout with card number, expiry date and CVV validation and automatic formatting
+- A rule-based chatbot (CineBot) that answers keywords, with timed delays to feel like a real API
+- Bookings and seat availability saved in the browser, so they survive a page reload
+
+**How it works**
+Seat state is tracked in a 2D array, and booked seats update the pricing and the display. Bookings are stored in localStorage and restored when the page loads.
+
+**Tech:** `HTML5` `CSS3` `JavaScript` `localStorage`
+**Deployed on:** Vercel
+
+**What I learned:** managing state in plain JavaScript without a framework, validating user input, and keeping the interface in sync with saved data.
+
+---
 
 ## 🛠️ Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,html,css,java,git,github,vscode,postman&perline=12" alt="Skills" />
-</p>
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Amandeep0008&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amandeep0008&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Amandeep0008&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Amandeep0008&theme=react-dark&hide_border=true" alt="Contribution graph" />
 </p>
 
 ## 🐍 Contribution snake
@@ -68,4 +108,4 @@ A movie ticket booking app with a seat map, tiered pricing, a validated checkout
 
 ## 📫 Contact
 
-amandeepsingh48525@gmail.com · [LinkedIn](https://www.linkedin.com/in/amandeep-singh-17304b320)
+amandeepsingh48525@gmail.com · [LinkedIn](https://www.linkedin.com/in/amandeep-singh-17304b320) · [Portfolio](https://amandeep-singh-portfolio7.vercel.app/)
