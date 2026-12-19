@@ -1,103 +1,48 @@
-<div align="center">
+![Amandeep Singh · Full-stack web developer in Kolkata, India](./assets/kolkata.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=Amandeep%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer&descAlignY=58&descSize=20" alt="Amandeep Singh banner" />
+[**Portfolio**](https://amandeep-singh-portfolio7.vercel.app/) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/amandeep-singh-17304b320) &nbsp; · &nbsp; [**Email me**](mailto:amandeepsingh48525@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=520&lines=Building+full-stack+apps+with+MERN;Real-time+apps+with+Socket.io;Open+to+junior+%26+intern+roles+across+India" alt="Typing animation" />
+I build web apps with **React, Node.js, Express and MongoDB**. I graduated in 2026 with a B.Tech in Information Technology. I’m available immediately for junior developer roles and internships in India.
 
-<br/>
+## Selected projects
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://amandeep-singh-portfolio7.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amandeep-singh-17304b320)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amandeepsingh48525@gmail.com)
+<table>
+  <tr>
+    <td width="34%"><a href="./assets/chat.jpg"><img src="./assets/chat.jpg" alt="ChatOrbit sample conversation in the General room" width="300" /></a></td>
+    <td>
+      <strong>ChatOrbit</strong> · Real-time group chat<br /><br />
+      Try switching rooms in the guest demo. Signed-in users chat live through Socket.IO and see the latest 50 messages from MongoDB.<br /><br />
+      <a href="https://orbit-chat-project.vercel.app/demo"><strong>Try the demo</strong></a> · <a href="https://github.com/Amandeep0008/chatorbit">Code</a> · <a href="https://github.com/Amandeep0008/chatorbit/blob/main/client/test/conversation.test.js">Tests</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="./assets/tracker.jpg"><img src="./assets/tracker.jpg" alt="Local tracker demo filtered to two sample applications in the Applied stage" width="300" /></a></td>
+    <td>
+      <strong>Job Application Tracker</strong> · MERN dashboard<br /><br />
+      Track applications across six stages with totals for each user. The live app requires sign-in. The local demo shown here uses sample data.<br /><br />
+      <a href="https://job-application-tracker-frontend-uu66.onrender.com/"><strong>Open app</strong></a> · <a href="https://github.com/Amandeep0008/job-application-tracker">Code</a> · <a href="https://github.com/Amandeep0008/job-application-tracker/blob/main/backend/test/jobs.test.js">API tests</a> · <a href="https://github.com/Amandeep0008/job-application-tracker/blob/main/frontend/test/pipeline.test.js">Filter tests</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="./assets/cinebook.jpg"><img src="./assets/cinebook.jpg" alt="CineBook seat map showing three selected seats with a total price of ₹650" width="300" /></a></td>
+    <td>
+      <strong>CineBook</strong> · Movie ticket booking<br /><br />
+      Select A1, C1 and E1 for a ₹650 total. Start the demo checkout and open a second tab to see the five-minute seat hold. No payment is taken.<br /><br />
+      <a href="https://cinebook-booking-engine.vercel.app/"><strong>Try the demo</strong></a> · <a href="https://github.com/Amandeep0008/cinebook-booking-engine">Code</a> · <a href="https://github.com/Amandeep0008/cinebook-booking-engine/blob/main/booking.test.js">Tests</a>
+    </td>
+  </tr>
+</table>
 
-</div>
+## A bug I fixed
 
-## 👋 About me
+In ChatOrbit, a slow request could load the wrong room’s messages. Checking the room name alone missed a case where I left General and came back before the first request finished.
 
-B.Tech IT graduate (2026) from Kolkata, India. I build full-stack web apps with React, Node.js, Express and MongoDB, and I'm looking for a junior or intern developer role.
+I gave each room visit a unique ID. To test the fix, I delayed the first query and switched from General to JavaScript and back. Only the final visit returned a message history.
 
-- 🔭 Building: real-time and full-stack projects
-- 📚 Learning: data structures and algorithms, backend fundamentals
-- 📍 Open to jobs in any city in India
+[See the change](https://github.com/Amandeep0008/chatorbit/pull/1) · [Read the server code](https://github.com/Amandeep0008/chatorbit/blob/main/server/index.js)
 
----
+## Tools I use
 
-## 🚀 Projects
-
-### 💬 ChatOrbit: real-time chat app
-[**Live demo**](https://orbit-chat-project.vercel.app/) · [**Source code**](https://github.com/Amandeep0008/chatorbit)
-
-![ChatOrbit chat screen](https://raw.githubusercontent.com/Amandeep0008/chatorbit/main/docs/screenshots/chat.png)
-
-A chat app where users sign up, join chat groups and talk live. Messages are saved, so the history is still there when you come back.
-
-**Features**
-- Register and log in with JWT authentication, with passwords hashed using bcrypt
-- Three chat groups (General, JavaScript, Random), each with its own separate conversation
-- Messages delivered instantly to everyone in the group using WebSockets (Socket.io)
-- The last 50 saved messages load when you join a group
-- Live online users list and an animated "typing" indicator
-- Responsive layout with avatars, message grouping and timestamps
-
-**How it works**
-The React app logs in through the REST API and receives a token. It then opens a Socket.io connection and sends the token in the handshake, and the server checks it before allowing the connection. Joining a group puts the user in a Socket.io room. Each message is saved in MongoDB and then broadcast to that room.
-
-**Tech:** `React` `Vite` `Node.js` `Express` `Socket.io` `MongoDB` `Mongoose` `JWT` `bcrypt`
-**Deployed on:** Vercel (frontend) and Render (backend)
-
-**What I learned:** how WebSockets differ from REST, how to keep conversations separate with rooms, how to protect a socket connection with JWT, and how to debug a production-only bug where file names are case-sensitive on Linux but not on Windows.
-
----
-
-### 📋 Job Application Tracker: full-stack MERN app
-[**Live demo**](https://job-application-tracker-frontend-uu66.onrender.com/) · [**Source code**](https://github.com/Amandeep0008/job-application-tracker)
-
-A tracker to keep all job applications in one place and see how the search is going.
-
-**Features**
-- Add, edit and delete job applications
-- Six pipeline stages (Wishlist, Applied, Assessment, Interviewing, Offered, Rejected) changed from a dropdown, with colored status badges
-- A stats dashboard showing the number of applications in each stage
-- Register and log in, with each user seeing only their own data
-
-**How it works**
-The Express API follows an MVC structure (routes, controllers and Mongoose models) with schema validation. Authentication uses JWT with bcrypt hashing, and a protect middleware guards every private route. The stats dashboard is powered by a MongoDB aggregation pipeline (`$match`, `$group`) that runs per user. The React frontend talks to the API through an Axios service layer.
-
-**Tech:** `React` `Vite` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `bcrypt` `Axios`
-**Deployed on:** Render, with environment-based configuration
-
-**What I learned:** structuring a backend in layers, securing routes with middleware, and using aggregation to compute data in the database instead of in the browser.
-
----
-
-### 🎬 CineBook: movie ticket booking app
-[**Live demo**](https://cinebook-booking-engine.vercel.app/) · [**Source code**](https://github.com/Amandeep0008/cinebook-booking-engine)
-
-A booking app where users browse movies, pick seats and check out.
-
-**Features**
-- Interactive seat map with premium, standard and economy tiers and dynamic pricing
-- Simulated checkout with card number, expiry date and CVV validation and automatic formatting
-- A rule-based chatbot (CineBot) that answers keywords, with timed delays to feel like a real API
-- Bookings and seat availability saved in the browser, so they survive a page reload
-
-**How it works**
-Seat state is tracked in a 2D array, and booked seats update the pricing and the display. Bookings are stored in localStorage and restored when the page loads.
-
-**Tech:** `HTML5` `CSS3` `JavaScript` `localStorage`
-**Deployed on:** Vercel
-
-**What I learned:** managing state in plain JavaScript without a framework, validating user input, and keeping the interface in sync with saved data.
-
----
-
-## 🛠️ Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,html,css,java,git,github,vscode,postman&perline=12" alt="Skills" />
-</p>
-
-
-## 📫 Contact
-
-amandeepsingh48525@gmail.com · [LinkedIn](https://www.linkedin.com/in/amandeep-singh-17304b320) · [Portfolio](https://amandeep-singh-portfolio7.vercel.app/)
+- **Frontend** · JavaScript, React, HTML, CSS, Vite
+- **Backend** · Node.js, Express, Socket.IO, MongoDB, Mongoose
+- **Testing and deployment** · Node.js test runner, Postman, Git, Vercel, Render

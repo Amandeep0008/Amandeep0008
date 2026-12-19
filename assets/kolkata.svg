@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="268" viewBox="0 0 1280 268" role="img" aria-labelledby="title desc">
+  <title id="title">Amandeep Singh · Full-stack web developer</title>
+  <desc id="desc">Kolkata, India. A line drawing of Howrah Bridge at sunset.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0.2" y2=".45">
+      <stop stop-color="#091c30"/><stop offset=".45" stop-color="#10344a"/>
+      <stop offset=".8" stop-color="#12606c"/><stop offset="1" stop-color="#187478"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffb678" stop-opacity=".6"/><stop offset="1" stop-color="#ff976a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffe8a3"/><stop offset="1" stop-color="#ff9063"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#1b5c64"/><stop offset="1" stop-color="#09273a"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#0b2338"/><stop offset=".41" stop-color="#0b2539"/>
+      <stop offset=".62" stop-color="#0b2539" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1280" height="268" rx="20"/></clipPath>
+    <g id="span" stroke-linejoin="round" fill="none">
+      <path d="M582 169 L698 111 757 68 812 98 904 124 967 124 M582 177 L696 149 757 129 834 136 904 148 967 148 M757 68 V189 M746 76 L740 189 M766 73 L774 189" stroke-width="5.5"/>
+      <path d="M582 170 L612 169 628 146 650 160 671 125 697 149 719 96 739 135 757 68 778 131 795 89 816 135 838 105 859 140 880 118 904 148 924 124 945 148 967 124 M740 189 L757 151 774 189 M746 76 L757 129 766 73 M739 136 L757 171 772 133" stroke-width="3.4"/>
+      <path d="M612 169 V185 M643 162 V185 M670 155 V185 M697 149 V185 M720 142 V185 M794 133 V185 M818 135 V185 M844 138 V185 M869 142 V185 M893 146 V185 M918 148 V185 M942 148 V185 M967 148 V185" stroke-width="2"/>
+      <path d="M734 223 V191 H780 V223Z" fill="#0d2738" stroke="none"/>
+    </g>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="268" fill="url(#sky)"/>
+    <ellipse cx="1046" cy="165" rx="325" ry="223" fill="url(#glow)"/>
+    <circle cx="1046" cy="139" r="75" fill="url(#sun)"/>
+    <g fill="#ddffef" opacity=".75">
+      <circle cx="637" cy="46" r="1.6"/><circle cx="698" cy="79" r="1.1"/><circle cx="784" cy="29" r="1.7"/>
+      <circle cx="955" cy="44" r="1.5"/><circle cx="1106" cy="26" r="1.1"/><circle cx="1220" cy="56" r="1.6"/>
+    </g>
+    <g fill="none" stroke="#f9e4bc" stroke-width="3" stroke-linecap="round" opacity=".8">
+      <path d="M849 65 q8 -2 13 5 q3 -9 12 -10 M883 42 q7 -1 10 5 q3 -8 10 -9 M910 70 q6 -2 10 4 q2 -7 8 -8"/>
+    </g>
+    <path fill="#15505b" d="M520 219V164h22v-10h10v-9h8v9h10v10h5v-19h16v25h19v-8h20v20h23v-10h32v16h38v11h42v-22h10v10h14v-15h10v8h34v17h8v-13h11v8h13v-7h15v7h28v3h26v-13h10v-12h14v19h13v-6h6v18h18v-9h9v5h36v-9h8v-12h5v12h17v-26h18v24h27v-9h22v-24h17v9h6v36h9v-21h26v5h12v-29h25v-13h8v13h7v32h10v-20h15v-17h26v-26h30v100z"/>
+    <path d="M520 203H1280V223H520Z" fill="#113548"/>
+    <rect x="520" y="217" width="760" height="51" fill="url(#river)"/>
+    <g stroke="#ffcf8a" stroke-linecap="round" stroke-width="2.7" opacity=".74">
+      <path d="M973 219h126m-104 5h61m14 0h48m-149 6h35m16 0h62m-78 6h46m21 1h22m-64 6h44m-21 6h-33m18 8h17"/>
+    </g>
+    <g stroke="#80d4c4" stroke-width="1.8" opacity=".32">
+      <path d="M603 226h67m67 17h88m12-21h60m-12 14h39m-12 17h82m-279-20h50m441 9h63m-148-14h85m-52 26h38m-366-6h34m386-24h46"/>
+    </g>
+    <g stroke="#0b2536">
+      <use href="#span"/><use href="#span" transform="translate(1934 0) scale(-1 1)"/>
+      <path d="M520 185H1280" stroke-width="11"/>
+      <path d="M572 179H1280" stroke-width="2" stroke="#f6c287"/>
+    </g>
+    <path d="M825 224h65l-11 8h-43zM837 223l9-9h20l9 9z" fill="#082336"/>
+    <path d="M842 220h26" stroke="#efb983" stroke-width="3" stroke-dasharray="6 3"/>
+    <rect width="1280" height="268" fill="url(#shade)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="55" y="67" fill="#8fdfd1" font-size="21" font-weight="700" letter-spacing="4.5">KOLKATA, INDIA</text>
+      <text x="51" y="145" font-size="68" font-weight="700" letter-spacing="-2.2" fill="#fff">Amandeep Singh</text>
+      <text x="54" y="204" font-size="34" fill="#cfe7f3">Full-stack web developer</text>
+    </g>
+  </g>
+</svg>
